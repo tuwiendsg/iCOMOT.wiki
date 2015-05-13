@@ -1,15 +1,23 @@
 ## rSYBL Messages
-### messages for service customers
-### internal events 
+### Messages for service customers
+add messages structure here
+### Internal events 
+add messages structure here
 
 ## MELA Messages
-### messages for service customers
-### internal events 
+### Messages for service customers
+add messages structure here
+### Internal events 
+add messages structure here
 
 ## Salsa Messages
-### messages for service customers
-### internal events 
+### Messages for service customers
+add messages structure here
+### Internal events 
+add messages structure here
 
 ## GovOps Messages
-### messages for service customers
-### internal events 
+### Messages for service customers
+add messages structure here
+### Internal events 
+add messages structure here
