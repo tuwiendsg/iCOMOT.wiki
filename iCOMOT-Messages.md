@@ -1,8 +1,10 @@
 ## rSYBL Messages
+Messages used currently by rSYBL are defined in https://github.com/tuwiendsg/rSYBL/tree/master/rSYBL-control-service-pom/rSYBL-cloud-application-dependency-graph/src/main/java/at/ac/tuwien/dsg/csdg/outputProcessing/eventsNotification. We can add later further messages, but this would be the initial request from the rSYBL side. 
 ### Messages for service customers
-add messages structure here
+* CustomEvent
+
 ### Internal events 
-add messages structure here
+* ActionPlanEvent
 
 ## MELA Messages
 ### Messages for service customers
