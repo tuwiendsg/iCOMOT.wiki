@@ -8,7 +8,7 @@ Message types & attributes:
 
 
 ### 1.2. Internal events 
-Currently we have ActionPlanEvent & ActionEvent events for describing the generated action plan and respectively for describing each enforced action.
+Internal events can also be consumed, for monitoring purposes, by rSYBL users. Currently we have ActionPlanEvent & ActionEvent events for describing the generated action plan and respectively for describing each enforced action.
 
 Message types & attributes:
 * ActionPlanEvent: Stage(START,FINISHED,FAILED), Type(NOTIFICATION, ERROR, UNHEALTHY_SP,ELASTICITY_CONTROL),serviceID, constraints (list of objects with type constraint), strategies (list of objects with type strategy)
@@ -16,7 +16,6 @@ Message types & attributes:
 
 ## 2. MELA Messages
 ### 2.1. Messages for service customers
-add messages structure here
 MELA could produce messages related to monitoring information and cost, and could consume messages related to new services added to be monitored, updated service structures, updated metric composition rules or service requirements. In general, messages could be generated using the helper JAXB classes used in the MELA core model: [MonitoredElement](https://github.com/tuwiendsg/MELA/blob/master/MELA-Core/MELA-Common/src/main/java/at/ac/tuwien/dsg/mela/common/monitoringConcepts/MonitoredElement.java), [MonitoredElementMonitoringSnapshot](https://github.com/tuwiendsg/MELA/blob/master/MELA-Core/MELA-Common/src/main/java/at/ac/tuwien/dsg/mela/common/monitoringConcepts/MonitoredElementMonitoringSnapshot.java), [Metric](https://github.com/tuwiendsg/MELA/blob/master/MELA-Core/MELA-Common/src/main/java/at/ac/tuwien/dsg/mela/common/monitoringConcepts/Metric.java), [MetricValue](https://github.com/tuwiendsg/MELA/blob/master/MELA-Core/MELA-Common/src/main/java/at/ac/tuwien/dsg/mela/common/monitoringConcepts/MetricValue.java), [Requirement](https://github.com/tuwiendsg/MELA/blob/master/MELA-Core/MELA-Common/src/main/java/at/ac/tuwien/dsg/mela/common/requirements/Requirement.java),  [CompositionRulesConfiguration](https://github.com/tuwiendsg/MELA/blob/master/MELA-Core/MELA-Common/src/main/java/at/ac/tuwien/dsg/mela/common/configuration/metricComposition/CompositionRulesConfiguration.java).
 
 
