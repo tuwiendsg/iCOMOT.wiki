@@ -17,8 +17,24 @@ Message types & attributes:
 ## 2. MELA Messages
 ### 2.1. Messages for service customers
 add messages structure here
+MELA could produce messages related to monitoring information and cost, and could consume messages related to new services added to be monitored, updated service structures, updated metric composition rules or service requirements. In general, messages could be generated using the helper JAXB classes used in the MELA core model: [MonitoredElement](https://github.com/tuwiendsg/MELA/blob/master/MELA-Core/MELA-Common/src/main/java/at/ac/tuwien/dsg/mela/common/monitoringConcepts/MonitoredElement.java), [MonitoredElementMonitoringSnapshot](https://github.com/tuwiendsg/MELA/blob/master/MELA-Core/MELA-Common/src/main/java/at/ac/tuwien/dsg/mela/common/monitoringConcepts/MonitoredElementMonitoringSnapshot.java), [Metric](https://github.com/tuwiendsg/MELA/blob/master/MELA-Core/MELA-Common/src/main/java/at/ac/tuwien/dsg/mela/common/monitoringConcepts/Metric.java), [MetricValue](https://github.com/tuwiendsg/MELA/blob/master/MELA-Core/MELA-Common/src/main/java/at/ac/tuwien/dsg/mela/common/monitoringConcepts/MetricValue.java), [Requirement](https://github.com/tuwiendsg/MELA/blob/master/MELA-Core/MELA-Common/src/main/java/at/ac/tuwien/dsg/mela/common/requirements/Requirement.java),  [CompositionRulesConfiguration](https://github.com/tuwiendsg/MELA/blob/master/MELA-Core/MELA-Common/src/main/java/at/ac/tuwien/dsg/mela/common/configuration/metricComposition/CompositionRulesConfiguration.java).
+
+
+### Messages for service customers
+* new metric value available
+* metric value outside specified boundaries
+* new cost computed
+* cost outside speficied specified boundaries
+
+### Messages from service customers
+* new service to monitor
+* service structure updated
+* remove service from monitoring
+* metric composition rules submitted/updated
+* service requirements submit/update
+
 ### 2.2. Internal events 
-add messages structure here
+no internal messages
 
 ## 3. Salsa Messages
 ### 3.1. Messages for service customers
