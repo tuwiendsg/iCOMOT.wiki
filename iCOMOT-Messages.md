@@ -4,14 +4,14 @@ Messages used currently by rSYBL are defined in https://github.com/tuwiendsg/rSY
 Currently we have messages encoded in CustomEvent - these events can be of several types, including UNHEALTHY_SP. 
 
 Message types & attributes:
-*
+* 
 
 
 ### Internal events 
 Currently we have ActionPlanEvent & ActionEvent events for describing the generated action plan and respectively for describing each enforced action.
 
 Message types & attributes:
-*
+* 
 
 ## MELA Messages
 ### Messages for service customers
