@@ -49,3 +49,7 @@ In the future, if we have usecases which require message oriented communication 
 
 ### 4.2. Internal events 
 Currently GovOps does not use or generate any internal events. All communication between the GovOps components and its agents is realized via REST API calls. Also, the integration of GovOps functionality within iCOMOT is done via the same APIs. 
+
+## 5. Elise
+###  5.1. Messages for service customers
+###  5.2. Internal events
