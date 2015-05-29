@@ -43,6 +43,9 @@ add messages structure here
 
 ## 4. GovOps Messages
 ### 4.1. Messages for service customers
-add messages structure here
+At the moment the customers consume GovOps functionality, by accessing the public (RESTful) APIs, provided by the framework. The reason for choosing this model is to enable technology independent communication (based on HTTP) and give the service consumers freedom to choose how they wish to implement higher-level GovOps processes.
+
+In the future, if we have usecases which require message oriented communication between the GovOps processes and the framework, we can extend the GovOps to also support this specific type of communication.
+
 ### 4.2. Internal events 
-add messages structure here
+Currently GovOps does not use or generate any internal events. All communication between the GovOps components and its agents is realized via REST API calls. Also, the integration of GovOps functionality within iCOMOT is done via the same APIs. 
