@@ -36,10 +36,12 @@ MELA could produce messages related to monitoring information and cost, and coul
 no internal messages
 
 ## 3. Salsa Messages
+SALSA could create a message on the change of the deployment state. Currently, information of deployment are exposed via RESTful API: [GET "/services/{serviceID}"](https://github.com/tuwiendsg/SALSA/blob/master/salsa-core-pom/salsa-common/src/main/java/at/ac/tuwien/dsg/cloud/salsa/common/interfaces/SalsaEngineServiceIntenal.java). Then each service unit/service topology can be query via [SALSA core model](https://github.com/tuwiendsg/SALSA/tree/master/salsa-core-pom/salsa-common/src/main/java/at/ac/tuwien/dsg/cloud/salsa/common/cloudservice/model).
 ### 3.1. Messages for service customers
-add messages structure here
+* Start new deployment: cloudserviceID, salsaIP, RESTEndpoint.
+* Deployment state: Status(DEPLOYED, ERROR), cloudServiceID, serviceInstanceID, RESTEndpoint.
 ### 3.2. Internal events 
-add messages structure here
+* Call service instance capability: salsaIP, cloudServiceID, serviceID, instanceID, actionName
 
 ## 4. GovOps Messages
 ### 4.1. Messages for service customers
