@@ -40,6 +40,7 @@ SALSA could create a message on the change of the deployment state. Currently, i
 ### 3.1. Messages for service customers
 * Start new deployment: cloudserviceID, salsaIP, RESTEndpoint.
 * Deployment state: Status(DEPLOYED, ERROR), cloudServiceID, serviceInstanceID, RESTEndpoint.
+
 ### 3.2. Internal events 
 * Call service instance capability: salsaIP, cloudServiceID, serviceID, instanceID, actionName
 
