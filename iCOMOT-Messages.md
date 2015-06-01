@@ -36,13 +36,13 @@ MELA could produce messages related to monitoring information and cost, and coul
 no internal messages
 
 ## 3. Salsa Messages
-SALSA could create a message on the change of the deployment state. Currently, information of deployment are exposed via RESTful API: [GET "/services/{serviceID}"](https://github.com/tuwiendsg/SALSA/blob/master/salsa-core-pom/salsa-common/src/main/java/at/ac/tuwien/dsg/cloud/salsa/common/interfaces/SalsaEngineServiceIntenal.java). Then each service unit/service topology can be query via [SALSA core model](https://github.com/tuwiendsg/SALSA/tree/master/salsa-core-pom/salsa-common/src/main/java/at/ac/tuwien/dsg/cloud/salsa/common/cloudservice/model).
+SALSA could create a message on the change of the deployment state. Currently, information of deployment are exposed via RESTful API: [GET: "/services/{serviceID}"](https://github.com/tuwiendsg/SALSA/blob/master/salsa-core-pom/salsa-common/src/main/java/at/ac/tuwien/dsg/cloud/salsa/common/interfaces/SalsaEngineServiceIntenal.java). Then each service unit/service topology can be query via [SALSA core model](https://github.com/tuwiendsg/SALSA/tree/master/salsa-core-pom/salsa-common/src/main/java/at/ac/tuwien/dsg/cloud/salsa/common/cloudservice/model).
 ### 3.1. Messages for service customers
-* Start new deployment: cloudserviceID, salsaIP, RESTEndpoint.
-* Deployment state: Status(DEPLOYED, ERROR), cloudServiceID, serviceInstanceID, RESTEndpoint.
+* A new deployment started: cloudserviceID, salsaIP, RESTEndpoint.
+* Deployment done: Status(DEPLOYED, ERROR), cloudServiceID, serviceUnitID, serviceInstanceID, RESTEndpoint.
 
 ### 3.2. Internal events 
-* Call service instance capability: salsaIP, cloudServiceID, serviceID, instanceID, actionName
+* Capability is called: salsaIP, cloudServiceID, serviceID, instanceID, actionName.
 
 ## 4. GovOps Messages
 ### 4.1. Messages for service customers
@@ -55,4 +55,8 @@ Currently GovOps does not use or generate any internal events. All communication
 
 ## 5. Elise
 ###  5.1. Messages for service customers
+* A query done: queryID, result.
+* New information is available: queryID, result. (the whole query)
 ###  5.2. Internal events
+* A new query submitted: eliseID, feedbackTopic, query.
+* New information is available: from (Elise ID), result. (information retrieved from a single Elise)
